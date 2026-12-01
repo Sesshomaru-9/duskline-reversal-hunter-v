@@ -1,0 +1,6 @@
+kit/
+kit.tar.gz
+backtest.py
+backtest2.py
+backtest3.py
+__pycache__/
